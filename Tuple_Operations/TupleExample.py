@@ -1,0 +1,8 @@
+li=list(map(int,input().split()))
+t=tuple(li)
+print(t)
+l=list(t)
+l.append(20)
+p=tuple(l)
+print(p)
+print(l)
