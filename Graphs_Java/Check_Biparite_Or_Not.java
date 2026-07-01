@@ -47,5 +47,6 @@ public class Check_Biparite_Or_Not {
     else{
         System.out.println("Not Biparite");
     }
+    sc.close();
     }
 }
